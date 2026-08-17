@@ -18,10 +18,10 @@ In this adoption lab, we will create an application for Incident Management. To 
 
 For people who missed the pre-workshop session, please refer to the recording and deck for the rules & preparation:
 
-* **Setup guide**: https://dam.sap.com/mac/u/a/C5HSPyJ.htm?rc=10&doi=SAP1080426
+* **Setup guide**: https://dam.sap.com/mac/app/p/pdf/asset/preview/S8znU2g?ltr=a&rc=10&doi=SAP1332150
 
 
 ## 4. How to obtain support
 
-* Put your question in Zoom chat or unmute yourself to ask.
-* If you need remote check, please use Zoom Raise Hand function and share your screen to explain the symptom.
+* Put your question in Teams chat or unmute yourself to ask.
+* If you need remote check, please use Teams Raise Hand function and share your screen to explain the symptom.
