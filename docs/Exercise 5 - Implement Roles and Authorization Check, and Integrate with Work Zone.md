@@ -150,9 +150,7 @@ Your application is launched in a site.
 
 
 
-## Summary
 
-You have integrated your deployed application to Work Zone.
 
 
 
